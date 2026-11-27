@@ -1,23 +1,6 @@
-# Gmail Manager — OAuth Automation and Local API Tooling
+# Gmail Manager
 
-**Python · FastAPI · Click · Google OAuth · Gmail API**
-
-A Gmail management application with a command-line interface and local web UI. It combines OAuth authentication, batch mailbox operations, unsubscribe handling, and a local subscription registry behind reusable Python services.
-
-## Engineering focus
-
-- **API integration:** OAuth token management and Gmail query/batch operations connect user intent to remote mailbox actions.
-- **Protocol handling:** RFC 8058 one-click unsubscribe and configurable fallback methods handle multiple subscription formats.
-- **Shared application services:** Click commands and FastAPI routes expose the same core operations while local configuration and registry data remain outside source control.
-
-## Evidence and scope
-
-Mailbox mutations require the user’s Google authorization and affect real account data. Preview queries before destructive operations. OAuth files and local registry data must remain private. The November 2026 unit run passed 12 tests; no live mailbox mutations were performed.
-
-## Source guide
-
-- [Application source](gmail_mgr)
-- [Unit tests](tests)
+Manage Gmail from a command line or local web interface. Group senders, search messages, and review unsubscribe options. Connect your own Google account during setup. Check a query before archiving or deleting mail.
 
 ## Quick start
 
